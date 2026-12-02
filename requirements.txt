@@ -1,0 +1,4 @@
+voila
+ipywidgets
+pandas>=3.0
+plotly>=6
